@@ -1,0 +1,13 @@
+# TickFlow AI chatbot — requirements
+# اتولدت من الـ imports الفعلية في api.py و chatbot.py و test_scenarios.py
+# النسخ دي هي اللي اختبارات الـ 42 سيناريو عدّت عليها النهاردة (2026-12-10)
+
+fastapi==0.166.0
+python-dotenv==1.2.4
+requests==2.34.2
+pydantic==2.14.4
+httpx==0.29.0  # للاختبارات بس (TestClient)
+
+# لتشغيل السيرفر: uvicorn api:app --port 8000
+# مش محتاجه الاختبارات، فمش متثبتة نسخة معينة هنا
+uvicorn
